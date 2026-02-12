@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.local
+*.pyc
+__pycache__/
+venv/
+.venv/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scan outputs (user data)
+*.xml
+!sample_scan.xml

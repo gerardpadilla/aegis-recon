@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nmaprun scanner="nmap" args="nmap -sV 192.168.1.0/24" start="1707123456" startstr="Wed Feb  7 12:30:56 2025">
+  <host starttime="1707123456" endtime="1707123500">
+    <status state="up" reason="echo-reply"/>
+    <address addr="192.168.1.50" addrtype="ipv4"/>
+    <hostnames><hostname name="fileserver.local" type="user"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="21"><state state="open" reason="syn-ack"/><service name="ftp" product="vsftpd" version="3.0.3"/></port>
+      <port protocol="tcp" portid="22"><state state="open" reason="syn-ack"/><service name="ssh" product="OpenSSH" version="8.2p1"/></port>
+      <port protocol="tcp" portid="445"><state state="open" reason="syn-ack"/><service name="smb" product="Samba" version="4.15.12"/></port>
+    </ports>
+  </host>
+  <host starttime="1707123456" endtime="1707123500">
+    <status state="up" reason="echo-reply"/>
+    <address addr="192.168.1.100" addrtype="ipv4"/>
+    <ports>
+      <port protocol="tcp" portid="80"><state state="open" reason="syn-ack"/><service name="http" product="Apache" version="2.4.41"/></port>
+      <port protocol="tcp" portid="443"><state state="open" reason="syn-ack"/><service name="https" product="Apache" version="2.4.41"/></port>
+    </ports>
+  </host>
+</nmaprun>
